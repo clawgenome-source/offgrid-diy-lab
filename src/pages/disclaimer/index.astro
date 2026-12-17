@@ -1,0 +1,194 @@
+---
+// src/pages/disclaimer/index.astro - 免責事項・法令順守ポリシー
+import Layout from '../../layouts/Layout.astro';
+import { siteConfig } from '../../config/site.config';
+
+const breadcrumbs = [
+  { name: 'ホーム', href: '/' },
+  { name: '免責事項', href: '/disclaimer/' },
+];
+---
+
+<Layout
+  title="免責事項"
+  currentPath="/disclaimer/"
+  description={`${siteConfig.siteName}における電気工事・DIY安全基準・価格/補助金情報の変動および損害等に関する免責事項を掲載しています。`}
+  breadcrumbs={breadcrumbs}
+>
+  <article class="legal-page">
+    <header class="page-header">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="パンくずリスト">
+          <ol>
+            <li><a href="/">ホーム</a></li>
+            <li aria-current="page">免責事項</li>
+          </ol>
+        </nav>
+        <h1 class="page-title">免責事項</h1>
+        <p class="page-description">
+          電気工事・DIY作業の安全基準、価格や補助金制度の変動、および当サイト掲載情報の利用に関する重要な注意事項です。
+        </p>
+      </div>
+    </header>
+
+    <div class="legal-body">
+      <div class="container legal-container">
+        <section class="legal-section legal-highlight">
+          <h2>1. 電気工事・法令順守に関する重要事項</h2>
+          <p>
+            太陽光発電設備の設置、系統連系、定置型蓄電池・ハイブリッドインバーター・V2H（Vehicle to Home）の接続、分電盤の改修や屋内配線作業など、電気工事士法に基づく<strong>電気工事士資格が必要な作業は、必ず電気工事士資格を持つ専門業者へご依頼ください</strong>。
+          </p>
+          <p>
+            当サイトに掲載している事例において、電気工事士の資格を要する工程はすべて有資格者へ施工を依頼して実施しています。無資格での電気工事は法令違反となるだけでなく、感電・漏電・火災など重大な事故につながるおそれがあるため、行わないでください。
+          </p>
+          <p>
+            ポータブル電源やソーラーパネルの運用についても、メーカーが定める定格容量・入力電圧・出力上限および取扱説明書の規定範囲内で安全にご使用ください。
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2>2. 井戸掘り・水質・ガス・DIY作業に関する安全注記</h2>
+          <p>
+            井戸掘削・浄水装置・太陽熱温水器・バイオガス発酵槽・断熱改修などのDIY作業は、地域ごとの条例・届出義務・建築基準法・消防法・水道法等の関係法令および安全基準を事前に確認したうえで実施してください。
+          </p>
+          <p>
+            特に井戸水や自作浄水装置を通じた水利用については、自治体の指針に従い専門機関での水質検査（水道法に基づく基準項目の検査等）を実施したうえで用途を判断し、安全確認のないまま飲用等に利用しないでください。可燃性ガスや溶接・電動工具を扱う作業についても、十分な安全対策を講じるか専門業者へご相談ください。
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2>3. 製品価格・仕様・補助金要件の変動について</h2>
+          <p>
+            当サイトに掲載している機器価格、施工費用、発電量・節電額の試算、および国・自治体の補助金制度（DER補助金、DR補助金、自治体独自補助金等）の条件・補助率・公募期間は、執筆時点の個人事例または調査情報であり、時期や地域・物件条件により常に変動します。
+          </p>
+          <p>
+            同額の補助や同様の節電効果・投資回収を保証するものではありません。製品の購入・導入・補助金申請にあたっては、<strong>必ず各メーカー、施工業者、経済産業省・自治体等の最新公式情報をご確認のうえご判断ください</strong>。
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2>4. 掲載情報の正確性・損害等の責任</h2>
+          <p>
+            当サイトでは実測データや一次情報に基づき可能な限り正確な情報を掲載するよう努めておりますが、誤情報が入り込んだり、情報が古くなったりする場合があります。当サイトに掲載された内容によって生じた損害・トラブル等について、当サイト運営者は一切の責任を負いかねます。
+          </p>
+          <p>
+            また、当サイトからリンクやバナーなどによって他のサイトに移動された場合、移動先サイトで提供される情報、サービス、商品等について一切の責任を負いません。
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2>5. 著作権・引用について</h2>
+          <p>
+            当サイトに掲載されている文章・図表・画像等の著作物の無断転載・無断複製を禁止します。引用を行う場合は、著作権法上の引用要件を満たしたうえで、出典として当サイト名および該当ページへのリンクを明記してください。
+          </p>
+          <p class="legal-date">
+            関連ページ：<a href="/about/">運営者情報</a> / <a href="/privacy-policy/">プライバシーポリシー</a> / <a href="/contact/">お問い合わせ</a>
+          </p>
+        </section>
+      </div>
+    </div>
+  </article>
+</Layout>
+
+<style>
+  .legal-page {
+    background: var(--color-bg);
+  }
+
+  .page-header {
+    background: var(--color-bg-white);
+    border-bottom: 1px solid var(--color-border);
+    padding: var(--space-2xl) 0 var(--space-xl);
+  }
+
+  .breadcrumb {
+    margin-bottom: var(--space-lg);
+  }
+
+  .breadcrumb ol {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-sm);
+    list-style: none;
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+  }
+
+  .breadcrumb a {
+    color: var(--color-text-secondary);
+  }
+
+  .breadcrumb li[aria-current='page'] {
+    color: var(--color-text);
+    font-weight: 500;
+  }
+
+  .breadcrumb li:not(:last-child)::after {
+    content: '/';
+    margin-left: var(--space-sm);
+    color: var(--color-text-muted);
+  }
+
+  .page-title {
+    font-size: clamp(var(--text-2xl), 5vw, var(--text-4xl));
+    font-weight: 800;
+    margin-bottom: var(--space-md);
+  }
+
+  .page-description {
+    font-size: var(--text-lg);
+    color: var(--color-text-secondary);
+    max-width: 720px;
+    margin: 0;
+  }
+
+  .legal-body {
+    padding: var(--space-2xl) 0 var(--space-3xl);
+  }
+
+  .legal-container {
+    max-width: 820px;
+  }
+
+  .legal-section {
+    background: var(--color-bg-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    padding: var(--space-2xl);
+    margin-bottom: var(--space-xl);
+  }
+
+  .legal-highlight {
+    border-left: 4px solid var(--color-warning);
+  }
+
+  .legal-section h2 {
+    font-size: var(--text-xl);
+    margin-bottom: var(--space-md);
+    padding-bottom: var(--space-sm);
+    border-bottom: 2px solid var(--color-primary);
+  }
+
+  .legal-section p {
+    color: var(--color-text-secondary);
+    font-size: var(--text-sm);
+    line-height: var(--leading-relaxed);
+  }
+
+  .legal-section p:last-child {
+    margin-bottom: 0;
+  }
+
+  .legal-date {
+    margin-top: var(--space-lg);
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+  }
+
+  @media (max-width: 640px) {
+    .legal-section {
+      padding: var(--space-lg);
+    }
+  }
+</style>
